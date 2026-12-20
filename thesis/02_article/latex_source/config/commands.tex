@@ -1,0 +1,51 @@
+% Custom commands and shortcuts for Persian Thesis Article
+
+\newcommand{\articleTitleFa}{بررسی ادراک زیبایی افراد عادی ایرانی در زمینه استفاده از کلیر الاینر و براکت سرامیکی و فلزی در سال ۱۴۰۵}
+
+\newcommand{\articleTitleEn}{Iranian Laypeople's Esthetic Perception of Clear Aligners, Ceramic Brackets, and Metal Brackets in 2026}
+
+% Custom Box Environments
+\newsavebox{\highlightsavebox}
+\newenvironment{highlightbox}{%
+  \par\vspace{6pt}\noindent
+  \begin{lrbox}{\highlightsavebox}%
+  \begin{minipage}{0.96\textwidth}%
+  \vspace{4pt}%
+}{%
+  \vspace{4pt}%
+  \end{minipage}%
+  \end{lrbox}%
+  \begin{center}%
+  \colorbox{SubtleBlue}{\usebox{\highlightsavebox}}%
+  \end{center}\vspace{6pt}\par
+}
+
+\newsavebox{\academicsavebox}
+\newenvironment{academicbox}{%
+  \par\vspace{6pt}\noindent
+  \begin{lrbox}{\academicsavebox}%
+  \begin{minipage}{0.96\textwidth}%
+  \vspace{4pt}%
+}{%
+  \vspace{4pt}%
+  \end{minipage}%
+  \end{lrbox}%
+  \begin{center}%
+  \colorbox{LightGray}{\usebox{\academicsavebox}}%
+  \end{center}\vspace{6pt}\par
+}
+
+\newsavebox{\summarysavebox}
+\newenvironment{summarybox}{%
+  \par\vspace{6pt}\noindent
+  \begin{lrbox}{\summarysavebox}%
+  \begin{minipage}{0.96\textwidth}%
+  \vspace{4pt}%
+}{%
+  \vspace{4pt}%
+  \end{minipage}%
+  \end{lrbox}%
+  \begin{center}%
+  \colorbox{SoftGreen}{\usebox{\summarysavebox}}%
+  \end{center}\vspace{6pt}\par
+}

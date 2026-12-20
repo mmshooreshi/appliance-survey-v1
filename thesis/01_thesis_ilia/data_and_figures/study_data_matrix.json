@@ -1,0 +1,169 @@
+{
+  "study_metadata": {
+    "author_fa": "امیرحسین عبادی",
+    "author_en": "Amirhossein Ebadi",
+    "student_id": "۴۰۱۱۱۲۷۲۰۴۳",
+    "title_fa": "بررسی ادراک زیبایی افراد عادی ایرانی در زمینه استفاده از کلیر الاینر و براکت سرامیکی و فلزی در سال ۱۴۰۵",
+    "title_en": "Iranian laypeople's esthetic perception of clear aligners, ceramic brackets and metal brackets in 2026",
+    "tracking_code": "۷۰۷۶۹",
+    "proposal_code": "۴۰۱۱۱۲۷۲۰۴۳",
+    "supervisor_1": "دکتر سید امیرحسین میرهاشمی (استاد و متخصص ارتودانتیکس)",
+    "supervisor_2": "دکتر عاطفه صفارشاهرودی (دانشیار و متخصص ارتودانتیکس)",
+    "methodology_consultant": "دکتر محمدجواد خرازی‌فرد (متخصص اپیدمیولوژی و آمار زیستی)",
+    "institution_fa": "دانشگاه علوم پزشکی تهران - دانشکده دندانپزشکی",
+    "entry_year_fa": "۱۳۹۸",
+    "defense_year_fa": "۱۴۰۵"
+  },
+  "sample_size": {
+    "target_pass11": 28,
+    "actual_n": 34
+  },
+  "demographics": {
+    "gender": {
+      "male": {"count": 17, "percent": 50.0, "percent_fa": "۵۰٫۰٪"},
+      "female": {"count": 17, "percent": 50.0, "percent_fa": "۵۰٫۰٪"}
+    },
+    "age_groups": [
+      {"code": 2, "label_fa": "۱۸ تا ۲۵ سال", "count": 8, "percent": 23.5, "percent_fa": "۲۳٫۵٪"},
+      {"code": 3, "label_fa": "۲۶ تا ۳۵ سال", "count": 25, "percent": 73.5, "percent_fa": "۷۳٫۵٪"},
+      {"code": 6, "label_fa": "بیش از ۵۰ سال", "count": 1, "percent": 2.9, "percent_fa": "۲٫۹٪"}
+    ],
+    "education": [
+      {"code": 2, "label_fa": "دانشجو", "count": 7, "percent": 20.6, "percent_fa": "۲۰٫۶٪"},
+      {"code": 3, "label_fa": "کارشناسی", "count": 8, "percent": 23.5, "percent_fa": "۲۳٫۵٪"},
+      {"code": 4, "label_fa": "کارشناسی ارشد", "count": 13, "percent": 38.2, "percent_fa": "۳۸٫۲٪"},
+      {"code": 5, "label_fa": "دکتری و بالاتر", "count": 6, "percent": 17.6, "percent_fa": "۱۷٫۶٪"}
+    ],
+    "dentist_screening": {
+      "laypeople": {"count": 30, "percent": 88.2, "percent_fa": "۸۸٫۲٪"},
+      "dental_professional": {"count": 4, "percent": 11.8, "percent_fa": "۱۱٫۸٪"}
+    },
+    "ortho_history": {
+      "none": {"count": 21, "percent": 61.8, "percent_fa": "۶۱٫۸٪"},
+      "fixed_bracket": {"count": 9, "percent": 26.5, "percent_fa": "۲۶٫۵٪"},
+      "removable_or_aligner": {"count": 4, "percent": 11.7, "percent_fa": "۱۱٫۷٪"}
+    }
+  },
+  "randomization_order": {
+    "p_value_order_effect": 0.627,
+    "p_value_order_effect_fa": "۰٫۶۲۷",
+    "distribution": [
+      {"order": 1, "sequence": "Aligner, Ceramic, Metal", "count": 5, "percent": 14.7},
+      {"order": 2, "sequence": "Aligner, Metal, Ceramic", "count": 7, "percent": 20.6},
+      {"order": 3, "sequence": "Ceramic, Aligner, Metal", "count": 5, "percent": 14.7},
+      {"order": 4, "sequence": "Ceramic, Metal, Aligner", "count": 6, "percent": 17.6},
+      {"order": 5, "sequence": "Metal, Aligner, Ceramic", "count": 6, "percent": 17.6},
+      {"order": 6, "sequence": "Metal, Ceramic, Aligner", "count": 5, "percent": 14.7}
+    ]
+  },
+  "vas_scores": {
+    "aligner": {
+      "mean": 7.41,
+      "sd": 1.50,
+      "median": 7.00,
+      "q1": 7.00,
+      "q3": 9.00,
+      "iqr": 2.00,
+      "min": 3,
+      "max": 10,
+      "mean_rank": 2.68,
+      "mean_fa": "۷٫۴۱",
+      "sd_fa": "۱٫۵۰",
+      "median_fa": "۷٫۰۰"
+    },
+    "ceramic": {
+      "mean": 6.12,
+      "sd": 1.68,
+      "median": 6.00,
+      "q1": 5.00,
+      "q3": 7.00,
+      "iqr": 2.00,
+      "min": 2,
+      "max": 9,
+      "mean_rank": 2.07,
+      "mean_fa": "۶٫۱۲",
+      "sd_fa": "۱٫۶۸",
+      "median_fa": "۶٫۰۰"
+    },
+    "metal": {
+      "mean": 4.68,
+      "sd": 1.66,
+      "median": 5.00,
+      "q1": 4.00,
+      "q3": 6.00,
+      "iqr": 2.00,
+      "min": 2,
+      "max": 8,
+      "mean_rank": 1.25,
+      "mean_fa": "۴٫۶۸",
+      "sd_fa": "۱٫۶۶",
+      "median_fa": "۵٫۰۰"
+    }
+  },
+  "hypothesis_tests": {
+    "friedman": {
+      "chi_square": 33.72,
+      "df": 2,
+      "p_value": "< 0.001",
+      "p_value_fa": "< ۰٫۰۰۱"
+    },
+    "pairwise_bonferroni": [
+      {
+        "pair": "Metal vs. Ceramic",
+        "pair_fa": "براکت فلزی در مقایسه با براکت سرامیکی",
+        "test_statistic": -0.824,
+        "std_test_statistic": -3.400,
+        "adj_p_value": 0.003,
+        "adj_p_value_fa": "۰٫۰۰۳",
+        "significant": true
+      },
+      {
+        "pair": "Metal vs. Aligner",
+        "pair_fa": "براکت فلزی در مقایسه با کلیر الاینر",
+        "test_statistic": -1.426,
+        "std_test_statistic": -5.886,
+        "adj_p_value": "< 0.001",
+        "adj_p_value_fa": "< ۰٫۰۰۱",
+        "significant": true
+      },
+      {
+        "pair": "Ceramic vs. Aligner",
+        "pair_fa": "براکت سرامیکی در مقایسه با کلیر الاینر",
+        "test_statistic": -0.603,
+        "std_test_statistic": -2.486,
+        "adj_p_value": 0.007,
+        "adj_p_value_fa": "۰٫۰۰۷",
+        "significant": true
+      }
+    ],
+    "spearman_correlations": [
+      {
+        "variables": "Aligner - Ceramic",
+        "variables_fa": "کلیر الاینر و براکت سرامیکی",
+        "r_s": 0.535,
+        "r_s_fa": "۰٫۵۳۵",
+        "p_value": 0.001,
+        "p_value_fa": "۰٫۰۰۱",
+        "significant": true
+      },
+      {
+        "variables": "Aligner - Metal",
+        "variables_fa": "کلیر الاینر و براکت فلزی",
+        "r_s": 0.125,
+        "r_s_fa": "۰٫۱۲۵",
+        "p_value": 0.482,
+        "p_value_fa": "۰٫۴۸۲",
+        "significant": false
+      },
+      {
+        "variables": "Ceramic - Metal",
+        "variables_fa": "براکت سرامیکی و براکت فلزی",
+        "r_s": 0.200,
+        "r_s_fa": "۰٫۲۰۰",
+        "p_value": 0.257,
+        "p_value_fa": "۰٫۲۵۷",
+        "significant": false
+      }
+    ]
+  }
+}

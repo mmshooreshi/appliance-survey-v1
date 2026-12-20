@@ -1,0 +1,129 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[a4paper, top=1.6cm, bottom=1.6cm, left=2cm, right=2cm]{geometry}
+\usepackage{graphicx}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{colortbl}
+\usepackage{xcolor}
+\usepackage{setspace}
+\usepackage{enumitem}
+
+\definecolor{AcademicNavy}{RGB}{20, 45, 85}
+\definecolor{DarkSlate}{RGB}{45, 55, 72}
+\definecolor{SubtleBlue}{RGB}{240, 245, 252}
+\definecolor{BorderGray}{RGB}{200, 210, 225}
+
+\setstretch{1.2}
+\usepackage[colorlinks=true, linkcolor=AcademicNavy, urlcolor=AcademicNavy]{hyperref}
+
+% LaTeX compatibility patch for bidi/xepersian tabular
+\makeatletter
+\def\MathCollectTrue{}
+\def\MathCollectFalse{}
+\def\@kernel@tabular@init{}
+\makeatother
+
+% XePersian
+\usepackage{xepersian}
+\settextfont{IRMitra}
+\setlatintextfont{Times New Roman}
+
+\pagestyle{empty}
+
+\begin{document}
+
+% Header Table
+\noindent
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcr}
+\parbox[c]{5.5cm}{
+\scriptsize\bfseries
+جمهوری اسلامی ایران\\
+دانشگاه علوم پزشکی و خدمات بهداشتی درمانی تهران\\
+دانشکده دندانپزشکی \quad|\quad گروه آموزشی ارتودنسی
+} &
+\parbox[c]{3.5cm}{\centering
+\includegraphics[height=1.35cm]{figures/tums_logo.png}
+} &
+\parbox[c]{4.5cm}{\raggedleft\scriptsize
+\textbf{تاریخ:} ۱۱ آذر ۱۴۰۵\\
+\textbf{شماره پایان‌نامه:} ۷۳۰۳\\
+\textbf{پیوست:} مقاله تحقیقی و صفحه عنوان
+}
+\end{tabular*}
+
+\vspace{2pt}
+{\color{AcademicNavy}\hrule height 1.2pt}
+\vspace{2pt}
+{\color{AcademicNavy}\hrule height 0.4pt}
+\vspace{8pt}
+
+\noindent
+{\normalsize\bfseries\color{AcademicNavy}سردبیر محترم مجله دندانپزشکی دانشگاه علوم پزشکی تهران}\par
+\vspace{4pt}
+\noindent
+{\small\bfseries با سلام و احترام؛}\par
+\vspace{3pt}
+\noindent
+{\small
+بدین‌وسیله مقاله پژوهشی و اصیل (\lr{Original Research Article}) با عنوان:
+\par\vspace{4pt}
+{\centering
+\textbf{«بررسی ادراک زیبایی افراد عادی ایرانی در زمینه استفاده از کلیر الاینر و براکت سرامیکی و فلزی در سال ۱۴۰۵»}
+\par\vspace{2pt}
+{\footnotesize\textbf{\lr{Iranian Laypeople's Esthetic Perception of Clear Aligners, Ceramic Brackets, and Metal Brackets in 2026}}}
+\par}
+\vspace{5pt}
+\noindent
+که مستخرج از پایان‌نامه دوره دکترای عمومی دندانپزشکی به شماره \textbf{۷۳۰۳} مصوب دانشکده دندانپزشکی دانشگاه علوم پزشکی و خدمات بهداشتی درمانی تهران (کد رهگیری سامانه پژوهشیار: \textbf{۷۰۷۶۹}) و منطبق با موازین کمیته اخلاق در پژوهش‌های زیست‌پزشکی دانشگاه علوم پزشکی تهران می‌باشد، جهت داوری تخصصی و انتشار در «مجله دندانپزشکی دانشگاه علوم پزشکی تهران» خدمت جنابعالی و اعضای محترم هیئت تحریریه تقدیم می‌گردد.
+\par}
+
+\vspace{6pt}
+\noindent
+{\small\bfseries\color{AcademicNavy}تعهدات قانونی و اخلاقی نویسندگان (منطبق بر راهنمای نویسندگان مجله):}
+\begin{enumerate}[label=\textbf{\arabic*.} , topsep=3pt, itemsep=2pt, parsep=0pt, leftmargin=18pt]
+\small
+\item \textbf{صحت و اصالت مطالب:} کلیه یافته‌ها، داده‌ها و تحلیل‌های آماری مندرج در این مقاله حاصل پژوهش اصیل نویسندگان بوده و صحت علمی آن‌ها تأیید می‌گردد.
+\item \textbf{عدم چاپ در سایر نشریات:} این مقاله قبلاً در هیچ نشریه، کتاب، همایش یا مجله علمی چاپی یا الکترونیکی داخلی یا خارجی به چاپ نرسیده است.
+\item \textbf{عدم ارسال همزمان:} مقاله حاضر همزمان برای هیچ نشریه دیگری ارسال نشده و تا پایان فرآیند داوری و تعیین تکلیف در این مجله، به نشریه دیگری ارسال نخواهد شد.
+\item \textbf{موازین اخلاقی و رضایت آگاهانه:} کلیه اصول بیانیه هلسینکی رعایت شده، از تمام شرکت‌کنندگان رضایت‌نامه آگاهانه الکترونیک اخذ گردیده، تصاویر صرفاً با هوش مصنوعی تولید شده و فاقد چهره یا اطلاعات هویتی بیماران حقیقی است و محرمانگی داده‌ها کاملاً حفظ شده است.
+\item \textbf{عدم تعارض منافع و شفافیت هوش مصنوعی:} هیچ‌گونه تعارض منافع مالی، تجاری یا سازمانی در خصوص این مطالعه وجود ندارد و ضوابط اعلام استفاده از ابزارهای هوش مصنوعی مطابق شیوه‌نامه مجله رعایت گردیده است.
+\item \textbf{پذیرش مسئولیت و نقش علمی:} کلیه امضاکنندگان ذیل حائز معیارهای نویسندگی (\lr{ICMJE}) بوده، در طراحی، اجرا، تحلیل یا نگارش مقاله مشارکت علمی داشته و مسئولیت محتوای علمی آن را متفقاً می‌پذیرند.
+\end{enumerate}
+
+\vspace{6pt}
+\noindent
+{\small\bfseries\color{AcademicNavy}جدول مشخصات و امضای نویسندگان:}
+\vspace{3pt}
+
+\noindent
+\small
+\begin{tabularx}{\textwidth}{|c|p{3.0cm}|X|p{3.1cm}|c|}
+\hline
+\rowcolor{SubtleBlue}
+\textbf{ردیف} & \textbf{نام و نام خانوادگی} & \textbf{رتبه علمی / سمت سازمانی} & \textbf{نقش در مطالعه} & \textbf{امضا} \\
+\hline
+۱ & امیرحسین عبادی & دانشجوی دوره دکترای عمومی دندانپزشکی، دانشکده دندانپزشکی دانشگاه علوم پزشکی تهران & نویسنده اول / مجری و جمع‌آوری داده & \rule{1.7cm}{0.4pt} \\
+\hline
+۲ & دکتر سید امیرحسین میرهاشمی & استاد، گروه آموزشی ارتودنسی، دانشکده دندانپزشکی دانشگاه علوم پزشکی تهران & استاد راهنمای اول / مؤلف مسؤول* & \rule{1.7cm}{0.4pt} \\
+\hline
+۳ & دکتر عاطفه صفارشاهرودی & دانشیار، گروه آموزشی ارتودنسی، دانشکده دندانپزشکی دانشگاه علوم پزشکی تهران & استاد راهنمای دوم / نظارت علمی & \rule{1.7cm}{0.4pt} \\
+\hline
+۴ & دکتر محمدجواد خرازی‌فرد & پژوهشگر و مشاور روش‌شناسی و آمار، پژوهشکده علوم دندانپزشکی دانشگاه علوم پزشکی تهران & استاد مشاور روش‌شناسی و تحلیل آماری & \rule{1.7cm}{0.4pt} \\
+\hline
+\end{tabularx}
+
+\vspace{8pt}
+\noindent
+\fcolorbox{AcademicNavy}{SubtleBlue}{%
+\parbox{0.975\textwidth}{%
+\scriptsize
+\textbf{* مشخصات مؤلف مسؤول:} دکتر سید امیرحسین میرهاشمی، استاد گروه آموزشی ارتودنسی، دانشکده دندانپزشکی، دانشگاه علوم پزشکی تهران.\\
+\textbf{نشانی پستی:} تهران، خیابان کارگر شمالی، بالاتر از تقاطع بزرگراه جلال آل‌احمد، دانشکده دندانپزشکی دانشگاه علوم پزشکی تهران، گروه آموزشی ارتودنسی. کد پستی: ۱۴۳۹۹۵۵۹۹۱\\
+\vspace{1pt}
+\textbf{تلفن:} \lr{(۰۲۱) ۴۲۷۹۴۱۰۲} \quad\textbullet\quad
+\textbf{پست الکترونیک:} \lr{drmirhashemi@yahoo.com}
+}%
+}
+
+\end{document}
